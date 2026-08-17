@@ -1,0 +1,1940 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>For You, Whenever You Need Me ♡</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- OPENING SCREEN -->
+    <main class="opening-screen" id="openingScreen">
+
+        <div class="stars">
+            <span>✦</span>
+            <span>✧</span>
+            <span>⋆</span>
+            <span>✦</span>
+            <span>✧</span>
+            <span>⋆</span>
+        </div>
+
+        <section class="welcome">
+
+            <p class="tiny-heading">a little something for you</p>
+
+            <h1>For you,<br>whenever you need me. ♡</h1>
+
+            <p class="subtitle">
+                A little place you can come to<br>
+                whenever you need a piece of me.
+            </p>
+
+            <!-- GIFT BOX -->
+            <button class="gift-box" id="giftBox" aria-label="Open the box">
+
+                <div class="lid">
+                    <div class="ribbon ribbon-horizontal"></div>
+                    <div class="ribbon ribbon-vertical"></div>
+
+                    <div class="bow">
+                        <span class="bow-left"></span>
+                        <span class="bow-right"></span>
+                        <span class="bow-knot"></span>
+                    </div>
+                </div>
+
+                <div class="box-body">
+                    <div class="box-ribbon"></div>
+                </div>
+
+            </button>
+
+            <p class="open-hint">
+                ✦ touch the box to open it ✦
+            </p>
+
+        </section>
+
+    </main>
+
+
+    <!-- HOUSE SCREEN -->
+    <main class="house-screen" id="houseScreen">
+
+        <div class="house-content">
+
+            <p class="tiny-heading">welcome to</p>
+
+            <h2>A Little Place For You ♡</h2>
+
+            <p class="house-intro">
+                Take your time. Everything here is for whenever you need it.
+            </p>
+
+           <div class="little-house">
+
+    <!-- BEDROOM -->
+    <button class="house-room bedroom" data-room="bedroom">
+        <div class="room-icon">🛏️</div>
+        <span>Bedroom</span>
+        <small>quiet things</small>
+    </button>
+
+    <!-- LETTERBOX -->
+    <button class="house-room letterbox" data-room="letters">
+        <div class="room-icon">💌</div>
+        <span>Letterbox</span>
+        <small>little letters</small>
+    </button>
+
+    <!-- CRICKET CORNER -->
+    <button class="house-room cricket" data-room="cricket">
+        <div class="room-icon">🏏</div>
+        <span>Cricket Corner</span>
+        <small>for your innings</small>
+    </button>
+
+    <!-- MEMORY WALL -->
+    <button class="house-room memories" data-room="memories">
+        <div class="room-icon">📸</div>
+        <span>Memory Wall</span>
+        <small>pieces of us</small>
+    </button>
+
+    <!-- COMFORT CORNER -->
+    <button class="house-room comfort" data-room="comfort">
+        <div class="room-icon">🧸</div>
+        <span>Comfort Corner</span>
+        <small>when you need me</small>
+    </button>
+
+    <!-- SECRET DRAWER -->
+    <button class="house-room secret-room" data-room="secret">
+        <div class="room-icon">🔐</div>
+        <span>Locked Drawer</span>
+        <small>something secret</small>
+    </button>
+
+</div>
+        </div>
+
+    </main>
+
+<!-- BEDROOM SCREEN -->
+<main class="room-screen" id="bedroomScreen">
+
+    <button class="back-button" id="bedroomBack">
+        ← back to the house
+    </button>
+
+    <div class="room-content bedroom-content">
+
+        <p class="tiny-heading">welcome to the</p>
+
+        <h2>Bedroom 🌙</h2>
+
+        <p class="room-description">
+            For the days your mind needs somewhere quiet.
+        </p>
+
+        <div class="card-grid">
+
+            <button class="memory-card sad-card" data-card="sad">
+                <div class="card-icon">🌧️</div>
+                <h3>Open when you're sad</h3>
+                <p>for the heavy days</p>
+            </button>
+
+            <button class="memory-card sleep-card" data-card="sleep">
+                <div class="card-icon">🌙</div>
+                <h3>Open when you can't sleep</h3>
+                <p>for the very late nights</p>
+            </button>
+
+           <button class="memory-card stress-card" data-card="finalcard">
+    <div class="card-icon">💌</div>
+    <h3>Open this after you've read all the cards</h3>
+    <p>one last little thing</p>
+</button>
+
+            <button class="memory-card overthinking-card" data-card="overthinking">
+                <div class="card-icon">💭</div>
+                <h3>Open when you're overthinking</h3>
+                <p>when your brain won't be quiet</p>
+            </button>
+
+        </div>
+
+        <div class="bedroom-stars">
+            <span>✦</span>
+            <span>⋆</span>
+            <span>✧</span>
+            <span>☾</span>
+        </div>
+
+    </div>
+
+</main>
+<!-- =========================
+     SAD CARD
+========================= -->
+
+<main class="card-screen sad-screen" id="sadScreen">
+
+    <!-- MOVING CLOUDS -->
+    <div class="clouds">
+        <div class="cloud cloud-one">☁</div>
+        <div class="cloud cloud-two">☁</div>
+        <div class="cloud cloud-three">☁</div>
+        <div class="cloud cloud-four">☁</div>
+    </div>
+
+    <!-- BACK BUTTON -->
+    <button class="back-button" id="sadBack">
+        ← back to the bedroom
+    </button>
+
+
+    <!-- PASSWORD AREA -->
+    <section class="lock-container" id="sadLock">
+
+        <div class="little-lock">🔐</div>
+
+        <p class="tiny-heading">this little letter is locked</p>
+
+        <h2>Open when you're sad.</h2>
+
+        <p class="lock-hint">
+            Enter your four-digit code ♡
+        </p>
+
+
+        <div class="pin-display" id="sadPinDisplay">
+            <span>○</span>
+            <span>○</span>
+            <span>○</span>
+            <span>○</span>
+        </div>
+
+
+        <div class="number-pad">
+
+            <button data-number="1">1</button>
+            <button data-number="2">2</button>
+            <button data-number="3">3</button>
+
+            <button data-number="4">4</button>
+            <button data-number="5">5</button>
+            <button data-number="6">6</button>
+
+            <button data-number="7">7</button>
+            <button data-number="8">8</button>
+            <button data-number="9">9</button>
+
+            <button class="clear-pin" data-action="clear">⌫</button>
+            <button data-number="0">0</button>
+            <button class="submit-pin" data-action="submit">♡</button>
+
+        </div>
+
+
+        <p class="wrong-code" id="sadWrongCode">
+            Hmm... that's not it. Try again ♡
+        </p>
+
+    </section>
+
+
+    <!-- ACCESS GRANTED -->
+    <section class="access-granted" id="sadAccess">
+
+        <div class="access-sparkles">
+            ✦ &nbsp; ✧ &nbsp; ✦
+        </div>
+
+        <p>ACCESS GRANTED</p>
+
+        <span>your letter is opening...</span>
+
+    </section>
+
+
+    <!-- ACTUAL LETTER -->
+    <section class="letter-container" id="sadLetter">
+
+        <div class="letter-paper">
+
+            <p class="tiny-heading">for the heavy days</p>
+
+            <h2>Hey you. 🌧️</h2>
+
+            <div class="letter-text">
+
+    <p>
+        Hey babyy
+    </p>
+
+    <p>
+        I am guessing u haven't had a very good day tdy... and that's why u opened this card.. and it's ok..m it's ok to feel the way u are feeling right now cause we all have our bad days... bad days irunda dan we'll learn to cherish our good days... 1st of all stop crying or panicking... take a sip of water breath and remember I am here for u... I am always right here for u... I loveee u soo much always remember that... however hard it gets remember that u can always run to me and I will fix everything... I'll try my best bcs u do soo much for me... the way u show up for me every single time.. even if it's just us meeting for like 5 mins is crazyy.. u remember when u cycled all the way from your paatis house to my tuition just to walk me home... who does that?... I feel soo blessed to have u baby... it's one bad day...it won't last that long... just puch through it... if it helps.. everytime I feel sad I think of u and the future I'll have with u one day.. where we are worry free and we are just together... it helps me push through all the rough times.. cause in the end it'll be worth it when I can be safe in your arms... u are a strong boy u can't get past this... and it's ok to feel sad and it's ok to cry... if u feel really overwhelmed just text me... I'll always be available for my babyy... now idk if this helped u in anyway but just smile once for me when u read this... cause I would want u to smile... I love u soo much squirrel
+    </p>
+
+</div>
+
+            <div class="letter-ending">
+                ♡
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+<!-- =========================
+     CAN'T SLEEP CARD
+========================= -->
+
+<main class="card-screen sleep-screen" id="sleepScreen">
+
+    <!-- MOVING CLOUDS -->
+    <div class="clouds">
+        <div class="cloud cloud-one">☁</div>
+        <div class="cloud cloud-two">☁</div>
+        <div class="cloud cloud-three">☁</div>
+        <div class="cloud cloud-four">☁</div>
+    </div>
+
+    <!-- STARS -->
+    <div class="sleep-stars">
+        <span>✦</span>
+        <span>⋆</span>
+        <span>✧</span>
+        <span>☾</span>
+        <span>✦</span>
+    </div>
+
+    <!-- BACK BUTTON -->
+    <button class="back-button" id="sleepBack">
+        ← back to the bedroom
+    </button>
+
+
+    <!-- PASSWORD AREA -->
+    <section class="lock-container" id="sleepLock">
+
+        <div class="little-lock">🌙</div>
+
+        <p class="tiny-heading">this little letter is locked</p>
+
+        <h2>Open when you can't sleep.</h2>
+
+        <p class="lock-hint">
+            Enter your four-digit code ♡
+        </p>
+
+        <div class="pin-display" id="sleepPinDisplay">
+            <span>○</span>
+            <span>○</span>
+            <span>○</span>
+            <span>○</span>
+        </div>
+
+        <div class="number-pad">
+
+            <button data-number="1">1</button>
+            <button data-number="2">2</button>
+            <button data-number="3">3</button>
+
+            <button data-number="4">4</button>
+            <button data-number="5">5</button>
+            <button data-number="6">6</button>
+
+            <button data-number="7">7</button>
+            <button data-number="8">8</button>
+            <button data-number="9">9</button>
+
+            <button class="clear-pin" data-action="clear">⌫</button>
+            <button data-number="0">0</button>
+            <button class="submit-pin" data-action="submit">♡</button>
+
+        </div>
+
+        <p class="wrong-code" id="sleepWrongCode">
+            Hmm... that's not it. Try again ♡
+        </p>
+
+    </section>
+
+
+    <!-- ACCESS GRANTED -->
+    <section class="access-granted" id="sleepAccess">
+
+        <div class="access-sparkles">
+            ✦ &nbsp; ✧ &nbsp; ✦
+        </div>
+
+        <p>ACCESS GRANTED</p>
+
+        <span>your letter is opening...</span>
+
+    </section>
+
+
+    <!-- ACTUAL LETTER -->
+    <section class="letter-container" id="sleepLetter">
+
+        <div class="letter-paper">
+
+            <p class="tiny-heading">for the very late nights</p>
+
+            <h2>Hey babe 🌙</h2>
+
+            <div class="letter-text">
+
+                <p>
+                    Hey babe
+                </p>
+
+                <p>
+                    Can't sleep?.. ok whatever it is you are worried about.. school, cricket or maybe u just can't sleep... relax.. u are fine.. u probably like 30 positions trying to sleep and u feel frustrated it didn't work?... it's fine.. maybe call me idc if it's 1 or 2 or 3 ... call me I'll put u to sleep.mm incase I don't pick... I am kinda a heavy sleeper soo.. yea .. mostly I won't... incase I dont.. calm down.. i agine me next to u patting your head making u fall asleep... telling u calm down everything is gonna be fine... cause it is.. now u are gonna fall asleep.. after reading this.. go wash your cash.. relax your body.. get your bat hug it throw your phone somewhere far away and just sleep... we'll deal with everything tomorrow... whatever it is... We can do this... I'll help u with whatever it is... it'll be all sorted u don't have to get everything figured out rn... now I just sleep kay?... good nigbt baby.. DO NOT SCROLL AFTER THIS ILL MURDER U... love u soo much squirrel
+                </p>
+
+            </div>
+
+            <div class="letter-ending">
+                ♡
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+<!-- =========================
+     OVERTHINKING CARD
+========================= -->
+
+<main class="card-screen overthinking-screen" id="overthinkingScreen">
+
+    <!-- FLOATING THOUGHT BUBBLES -->
+    <div class="thought-bubbles">
+        <span class="thought thought-one">○</span>
+        <span class="thought thought-two">○</span>
+        <span class="thought thought-three">○</span>
+        <span class="thought thought-four">○</span>
+        <span class="thought thought-five">○</span>
+    </div>
+
+    <!-- BACK BUTTON -->
+    <button class="back-button" id="overthinkingBack">
+        ← back to the bedroom
+    </button>
+
+    <!-- PASSWORD AREA -->
+    <section class="lock-container" id="overthinkingLock">
+
+        <div class="little-lock">💭</div>
+
+        <p class="tiny-heading">this little letter is locked</p>
+
+        <h2>Open when you're overthinking.</h2>
+
+        <p class="lock-hint">
+            Enter your four-digit code ♡
+        </p>
+
+        <div class="pin-display" id="overthinkingPinDisplay">
+            <span>○</span>
+            <span>○</span>
+            <span>○</span>
+            <span>○</span>
+        </div>
+
+        <div class="number-pad">
+
+            <button data-number="1">1</button>
+            <button data-number="2">2</button>
+            <button data-number="3">3</button>
+
+            <button data-number="4">4</button>
+            <button data-number="5">5</button>
+            <button data-number="6">6</button>
+
+            <button data-number="7">7</button>
+            <button data-number="8">8</button>
+            <button data-number="9">9</button>
+
+            <button class="clear-pin" data-action="clear">⌫</button>
+            <button data-number="0">0</button>
+            <button class="submit-pin" data-action="submit">♡</button>
+
+        </div>
+
+        <p class="wrong-code" id="overthinkingWrongCode">
+            Hmm... that's not it. Try again ♡
+        </p>
+
+    </section>
+
+    <!-- ACCESS GRANTED -->
+    <section class="access-granted" id="overthinkingAccess">
+
+        <div class="access-sparkles">
+            ✦ &nbsp; ✧ &nbsp; ✦
+        </div>
+
+        <p>ACCESS GRANTED</p>
+
+        <span>your letter is opening...</span>
+
+    </section>
+
+    <!-- ACTUAL LETTER -->
+    <section class="letter-container" id="overthinkingLetter">
+
+        <div class="letter-paper">
+
+            <p class="tiny-heading">when your brain won't be quiet</p>
+
+            <h2>Hey babe 💭</h2>
+
+            <div class="letter-text">
+
+                <p>
+                    Hey babe
+                </p>
+
+                <p>
+                    I know you'd probably open this like 737228 times cause... like u go to a hundred different classes now like.. orrr REMEMBER WHEN U WENT TO A HUNDRED DIFFERENT CLASSES IN 12TH... babe u survived that or BABE U ARE FREAKING SURVIVING THAT for soo long... it's ok to feel overwhelmed but just know... u are doing great... it's fine if everything feels out of control now.. it'll be ok... we'll figure this out.. u are not alone.. I am right here.. one text or call away... u don't have to have a hundred thoughts floating around and try to figure out each one on your own.. u can blurt it all out to me and I'll be able to help.. cause yk I am caught up in the overthinking mess all the time.. trust me when I say I know what to do... I got u ... just breath... u aren't carry this alone... everything will be sorted I promise... I'll take care of it just talk to me...ok?... for now just don't think about anything breath relax take a warm bath and take a nap or if it's alrdy late go to sleep... u are going to fine... u are strong... We are strong.. we'll get through this. I Love you sooo much squirrel
+                </p>
+
+            </div>
+
+            <div class="letter-ending">
+                ♡
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+<!-- =========================
+     FINAL CARD
+========================= -->
+
+<main class="card-screen final-card-screen" id="finalCardScreen">
+
+    <!-- FALLING PETALS -->
+    <div class="final-petals">
+        <span>❀</span>
+        <span>♡</span>
+        <span>✦</span>
+        <span>❀</span>
+        <span>♡</span>
+        <span>✧</span>
+    </div>
+
+    <!-- BACK BUTTON -->
+    <button class="back-button" id="finalCardBack">
+        ← back to the bedroom
+    </button>
+
+
+    <!-- PASSWORD AREA -->
+    <section class="lock-container" id="finalCardLock">
+
+        <div class="little-lock">💌</div>
+
+        <p class="tiny-heading">one last little letter</p>
+
+        <h2>Open this after you've read all the cards.</h2>
+
+        <p class="lock-hint">
+            Enter your four-digit code ♡
+        </p>
+
+        <div class="pin-display" id="finalCardPinDisplay">
+            <span>○</span>
+            <span>○</span>
+            <span>○</span>
+            <span>○</span>
+        </div>
+
+        <div class="number-pad">
+
+            <button data-number="1">1</button>
+            <button data-number="2">2</button>
+            <button data-number="3">3</button>
+
+            <button data-number="4">4</button>
+            <button data-number="5">5</button>
+            <button data-number="6">6</button>
+
+            <button data-number="7">7</button>
+            <button data-number="8">8</button>
+            <button data-number="9">9</button>
+
+            <button class="clear-pin" data-action="clear">⌫</button>
+            <button data-number="0">0</button>
+            <button class="submit-pin" data-action="submit">♡</button>
+
+        </div>
+
+        <p class="wrong-code" id="finalCardWrongCode">
+            Hmm... that's not it. Try again ♡
+        </p>
+
+    </section>
+
+
+    <!-- ACCESS GRANTED -->
+    <section class="access-granted" id="finalCardAccess">
+
+        <div class="access-sparkles">
+            ✦ &nbsp; ♡ &nbsp; ✦
+        </div>
+
+        <p>ACCESS GRANTED</p>
+
+        <span>one last letter...</span>
+
+    </section>
+
+
+    <!-- ACTUAL LETTER -->
+    <section class="letter-container" id="finalCardLetter">
+
+        <div class="letter-paper">
+
+            <p class="tiny-heading">you made it to the end ♡</p>
+
+            <h2>Hey baby.</h2>
+
+            <div class="letter-text">
+
+                <p>
+                    Hey baby.
+                </p>
+
+                <p>
+                    So u finished reading all of them eh? u were sad, happy, had a good day a bad a day u missed me and i somehow helped u though it didn't I... back pats for me hehe... i just made these cause I know I won't always be able to yk be there for u right in the moment u need me cause... I sleep a lot and like.. my phone percentage is always low and all that shit.. but trust me when I say this whatever I said in those letters is what I'll let u... atleast a summary of what I'll tell u cause each one of them I spent a minimum of 10 minutes thinking through and writting... so I mean every word... even know as I write this u are telling me how u hate it when porikies come ul to your female frnds.. gosh are u cute... just remember.. don't worry about me getting jelous of your girl bestie annol... I love u sooo muchhh... the way u look the way u feel the way u aree.m I can't believe u read everything... I feeel sooo goood that I was able to write all this for u... I will write more and more for u... and each letter will be special... I love u sooo much squirrel
+                </p>
+
+            </div>
+
+            <div class="letter-ending">
+                ♡
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+<!-- LETTERBOX SCREEN -->
+<main class="room-screen" id="letterboxScreen">
+
+    <button class="back-button" id="letterboxBack">
+        ← back to the house
+    </button>
+
+    <div class="room-content letterbox-content">
+
+        <p class="tiny-heading">welcome to the</p>
+
+        <h2>Letterbox 💌</h2>
+
+        <p class="room-description">
+            Some things are easier to say in a letter.
+        </p>
+
+        <div class="card-grid">
+
+            <button class="memory-card hug-card" data-card="hug">
+                <div class="card-icon">🫂</div>
+                <h3>Open when you need a hug</h3>
+                <p>consider this an emergency hug</p>
+            </button>
+
+            <button class="memory-card miss-card" data-card="missme">
+                <div class="card-icon">🥺</div>
+                <h3>Open when you miss me</h3>
+                <p>for when i'm a little too far away</p>
+            </button>
+
+            <button class="memory-card fight-card" data-card="fight">
+                <div class="card-icon">💌</div>
+                <h3>Open when we fought</h3>
+                <p>even when we're annoyed at each other</p>
+            </button>
+
+            <button class="memory-card reassurance-card" data-card="reassurance">
+                <div class="card-icon">❤️</div>
+                <h3>Open when you need to know I won't leave you</h3>
+                <p>and that i love you</p>
+            </button>
+
+        </div>
+
+        <div class="letterbox-decorations">
+            <span>♡</span>
+            <span>✦</span>
+            <span>💌</span>
+            <span>✧</span>
+        </div>
+
+    </div>
+
+</main>
+<!-- =========================
+     HUG CARD
+========================= -->
+
+<main class="card-screen hug-screen" id="hugScreen">
+
+    <!-- BACK BUTTON -->
+    <button class="back-button" id="hugBack">
+        ← back to the letterbox
+    </button>
+
+
+    <!-- PASSWORD AREA -->
+    <section class="lock-container" id="hugLock">
+
+        <div class="little-lock">🫂</div>
+
+        <p class="tiny-heading">this little letter is locked</p>
+
+        <h2>Open when you need a hug.</h2>
+
+        <p class="lock-hint">
+            Enter your four-digit code ♡
+        </p>
+
+        <div class="pin-display" id="hugPinDisplay">
+            <span>○</span>
+            <span>○</span>
+            <span>○</span>
+            <span>○</span>
+        </div>
+
+        <div class="number-pad">
+
+            <button data-number="1">1</button>
+            <button data-number="2">2</button>
+            <button data-number="3">3</button>
+
+            <button data-number="4">4</button>
+            <button data-number="5">5</button>
+            <button data-number="6">6</button>
+
+            <button data-number="7">7</button>
+            <button data-number="8">8</button>
+            <button data-number="9">9</button>
+
+            <button class="clear-pin" data-action="clear">⌫</button>
+            <button data-number="0">0</button>
+            <button class="submit-pin" data-action="submit">♡</button>
+
+        </div>
+
+        <p class="wrong-code" id="hugWrongCode">
+            Hmm... that's not it. Try again ♡
+        </p>
+
+    </section>
+
+
+    <!-- ACCESS GRANTED -->
+    <section class="access-granted" id="hugAccess">
+
+        <div class="access-sparkles">
+            ✦ &nbsp; ♡ &nbsp; ✦
+        </div>
+
+        <p>ACCESS GRANTED</p>
+
+        <span>your hug is waiting...</span>
+
+    </section>
+
+
+    <!-- ACTUAL LETTER -->
+    <section class="letter-container" id="hugLetter">
+
+        <div class="letter-paper">
+
+            <p class="tiny-heading">emergency virtual hug</p>
+
+            <h2>Hey babyyy 🫂</h2>
+
+            <div class="letter-text">
+
+                <p>
+                    Hey babyyy
+                </p>
+
+                <p>
+                    Soo someone wants a hug eh?? but we are too far apart for it to happen:(
+... and iikkk it's frustratinggg... if it were up to me I would teleported there rn and give u the biggest hug and all the kisses you'll everrr neeed... but life is unfair... isn't it?... everyday even though we don't get to meet as much even though we don't see each other as much... I think of... I think of touching u... being with u and cuddling... when I wanna hug u i just imagine it cause that's all we can do at this point... i imagine everything around us going silent and i imagine feeling warm in your arms as I get to smell my most favourite smell ever... ikkk weirddd.. but I loveee your smellll soo much... Now since u opened this card this is official declaration that I owe u one hug with no expiration date... and pls don't pull back or take your hand from me if u are sweaty... cause for the last time... I love your sweat... call me weird idc but it makes me feel a part of u mixes with me and stays with me... weirddd ik but I love itt and u shouldn't ever take your hands off me again if u sweat ok?... so now... just imagine me giving u big hug wiljile u close your eyes and remember even though we aren't in the same room we arent together... i wanna hug now as much as u want it.... I love u soo much squirrel
+                </p>
+
+            </div>
+
+            <button class="hug-received-button" id="hugReceivedButton">
+                🧸 HUG RECEIVED ♡
+            </button>
+
+            <p class="hug-after-message" id="hugAfterMessage">
+                emergency hug successfully delivered ♡
+            </p>
+
+            <div class="letter-ending">
+                ♡
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- TEDDY BEARS GET CREATED HERE -->
+    <div class="teddy-container" id="teddyContainer"></div>
+
+</main>
+<!-- =========================
+     MISS ME CARD
+========================= -->
+
+<main class="card-screen miss-screen" id="missScreen">
+
+    <button class="back-button" id="missBack">
+        ← back to the letterbox
+    </button>
+
+    <!-- HOW MUCH DO YOU MISS ME? -->
+    <section class="miss-question" id="missQuestion">
+
+        <div class="miss-heart">♡</div>
+
+        <p class="tiny-heading">very important question</p>
+
+        <h2>How much do you miss me?</h2>
+
+        <div class="miss-options">
+            <button class="miss-option">a little 🤏</button>
+            <button class="miss-option">quite a lot 🥺</button>
+            <button class="miss-option">an embarrassing amount 😭</button>
+            <button class="miss-option">MORE THAN U MISS ME</button>
+        </div>
+
+        <p class="miss-response" id="missResponse"></p>
+
+    </section>
+
+
+    <!-- PASSWORD AREA -->
+    <section class="lock-container miss-lock" id="missLock">
+
+        <div class="little-lock">🔐</div>
+
+        <p class="tiny-heading">okay fine... you may proceed</p>
+
+        <h2>Open when you miss me.</h2>
+
+        <p class="lock-hint">
+            Enter your four-digit code ♡
+        </p>
+
+        <div class="pin-display" id="missPinDisplay">
+            <span>○</span>
+            <span>○</span>
+            <span>○</span>
+            <span>○</span>
+        </div>
+
+        <div class="number-pad">
+
+            <button data-number="1">1</button>
+            <button data-number="2">2</button>
+            <button data-number="3">3</button>
+
+            <button data-number="4">4</button>
+            <button data-number="5">5</button>
+            <button data-number="6">6</button>
+
+            <button data-number="7">7</button>
+            <button data-number="8">8</button>
+            <button data-number="9">9</button>
+
+            <button data-action="clear">⌫</button>
+            <button data-number="0">0</button>
+            <button data-action="submit">♡</button>
+
+        </div>
+
+        <p class="wrong-code" id="missWrongCode">
+            Hmm... that's not it. Try again ♡
+        </p>
+
+    </section>
+
+
+    <!-- ACCESS GRANTED -->
+    <section class="access-granted" id="missAccess">
+
+        <div class="access-sparkles">
+            ✦ &nbsp; ♡ &nbsp; ✦
+        </div>
+
+        <p>ACCESS GRANTED</p>
+
+        <span>your letter is opening...</span>
+
+    </section>
+
+
+    <!-- LETTER -->
+    <section class="letter-container" id="missLetter">
+
+        <div class="letter-paper">
+
+            <p class="tiny-heading">for when i'm a little too far away</p>
+
+            <h2>Hey Baby ♡</h2>
+
+            <div class="letter-text">
+
+                <p>Hey Baby</p>
+
+                <p>U miss me?.. ofc u do .. and I am pretty sure I am 100% missing u too... like soo much.. I miss u more sir..  I wish the days where u say baby I miss u come to me and i just came yk come to u without having to worry about our parents or what others think could come soon... but hey for now all we can do is.. close our eyes and think of the little time we get to spend with each other as the distance and wait makes these times even more special... and how we start of on some random srs topic and drift off to something unhinged and horny as hell... the amount of chaose and messiness btw u and me is crazyyy and that's why I love us... We are sooo damn messy but we still stay... We don't expect a full guided and book based relationship where we have to follow structure and expect shit and go all u don't put enough effort into this kinda thing... We just work... soo we are not going anywhere.. I am not going anywhere... all this wait will be worth it when we live together cuddling all day long... till then everytime u miss me maybe look at our photos... remember our best moments like where it all began and our first make out or maybe Jananayagan ;)... or u can just text me... cause u and I know both know I am vetti aff.. for u I'll always have time... just text me saying I miss u and I'll rant in detail about how I miss u more and the crazy day dreams I had about u... I misss u too baby... I miss u more... i lovee u soo much squirrel</p>
+
+            </div>
+
+            <div class="letter-ending">♡</div>
+
+        </div>
+
+    </section>
+
+</main>
+<!-- =========================
+     WE FOUGHT CARD
+========================= -->
+
+<main class="card-screen fight-screen" id="fightScreen">
+
+    <!-- PAPER DECOR -->
+    <div class="fight-paper-decor">
+        <span>✦</span>
+        <span>♡</span>
+        <span>✧</span>
+        <span>💌</span>
+    </div>
+
+    <!-- BACK BUTTON -->
+    <button class="back-button" id="fightBack">
+        ← back to the letterbox
+    </button>
+
+    <!-- PASSWORD AREA -->
+    <section class="lock-container" id="fightLock">
+
+        <div class="little-lock">💌</div>
+
+        <p class="tiny-heading">this little letter is locked</p>
+
+        <h2>Open when we fought.</h2>
+
+        <p class="lock-hint">
+            Enter your four-digit code ♡
+        </p>
+
+        <div class="pin-display" id="fightPinDisplay">
+            <span>○</span>
+            <span>○</span>
+            <span>○</span>
+            <span>○</span>
+        </div>
+
+        <div class="number-pad">
+
+            <button data-number="1">1</button>
+            <button data-number="2">2</button>
+            <button data-number="3">3</button>
+
+            <button data-number="4">4</button>
+            <button data-number="5">5</button>
+            <button data-number="6">6</button>
+
+            <button data-number="7">7</button>
+            <button data-number="8">8</button>
+            <button data-number="9">9</button>
+
+            <button data-action="clear">⌫</button>
+            <button data-number="0">0</button>
+            <button data-action="submit">♡</button>
+
+        </div>
+
+        <p class="wrong-code" id="fightWrongCode">
+            Hmm... that's not it. Try again ♡
+        </p>
+
+    </section>
+
+    <!-- ACCESS GRANTED -->
+    <section class="access-granted" id="fightAccess">
+
+        <div class="access-sparkles">
+            ✦ &nbsp; ♡ &nbsp; ✦
+        </div>
+
+        <p>ACCESS GRANTED</p>
+
+        <span>your letter is opening...</span>
+
+    </section>
+
+    <!-- ACTUAL LETTER -->
+    <section class="letter-container" id="fightLetter">
+
+        <div class="letter-paper fight-letter-paper">
+
+            <p class="tiny-heading">even when we're annoyed at each other</p>
+
+            <h2>Heyy babee 💌</h2>
+
+            <div class="letter-text">
+
+                <p>
+                    Heyy babee
+                </p>
+
+                <p>
+                    okkk soo we fought... u are made or maybe I am mad... i probably said something stupid or we both probably said something stupid and u and I both now we are trying to wait to see who'll text who first... trust me... I know I'll break the ice cause... I can't sleep thinking we fought.. but whatever it is just know that I love u no matter what... so we fought.. doesn't mean it's gonna say this way.. fighting and being able to sort things out is actually good for us.. it won't always be sunshines and rainbows la... and u being mad at me also doesn't mean u don't care ... and ik that soo I will be fine... whatever happens let's talk it out.. not avoid it... not wait for the other person to break the ice and definitely not just let it subside and take care of itself... for now just calm down... yk I love u right?... no matter what happens one day we are gonna look back at this fight and laugh about it and you'll tell me how u got to open this very card...  one fight doens't define our relationship... and no whatever u did I won't leave u no matter what I'll talk it out.. and I know whatever I did u won't leave me... I can be a bit stubborn at times... i apologise I'm advance if u are dealing with that side of me who knows she's wrong and she is too proud to admit it... all the best with her... but whatever happens yk what .. here's a secret hack... if she is in yk.. THAT kind of a mood and she's telling at u tell her 'I love u Chinnu' and that could be code for hey I read your card cause... I felt bad about us fighting and that'll calm her down... cause u read her card which she won't on 17th august exactly at 9.46pm... yea crazzyyy... whatever happens in this fight or whatever happens when we fight again one day... no one's leaving... We Love each other and I know both of us will get each other... love u soo much squirrel
+                </p>
+
+            </div>
+
+            <div class="letter-ending">
+                ♡
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+<!-- =========================
+     I WON'T LEAVE YOU CARD
+========================= -->
+
+<main class="card-screen reassurance-screen" id="reassuranceScreen">
+
+    <div class="reassurance-hearts">
+        <span>♡</span>
+        <span>✦</span>
+        <span>♡</span>
+        <span>✧</span>
+        <span>♡</span>
+    </div>
+
+    <button class="back-button" id="reassuranceBack">
+        ← back to the letterbox
+    </button>
+
+    <!-- PASSWORD AREA -->
+    <section class="lock-container" id="reassuranceLock">
+
+        <div class="little-lock">❤️</div>
+
+        <p class="tiny-heading">this little letter is locked</p>
+
+        <h2>Open when you need to know I won't leave you.</h2>
+
+        <p class="lock-hint">
+            Enter your four-digit code ♡
+        </p>
+
+        <div class="pin-display" id="reassurancePinDisplay">
+            <span>○</span>
+            <span>○</span>
+            <span>○</span>
+            <span>○</span>
+        </div>
+
+        <div class="number-pad">
+
+            <button data-number="1">1</button>
+            <button data-number="2">2</button>
+            <button data-number="3">3</button>
+
+            <button data-number="4">4</button>
+            <button data-number="5">5</button>
+            <button data-number="6">6</button>
+
+            <button data-number="7">7</button>
+            <button data-number="8">8</button>
+            <button data-number="9">9</button>
+
+            <button data-action="clear">⌫</button>
+            <button data-number="0">0</button>
+            <button data-action="submit">♡</button>
+
+        </div>
+
+        <p class="wrong-code" id="reassuranceWrongCode">
+            Hmm... that's not it. Try again ♡
+        </p>
+
+    </section>
+
+    <!-- ACCESS GRANTED -->
+    <section class="access-granted" id="reassuranceAccess">
+
+        <div class="access-sparkles">
+            ♡ &nbsp; ✦ &nbsp; ♡
+        </div>
+
+        <p>ACCESS GRANTED</p>
+
+        <span>just in case you needed reminding...</span>
+
+    </section>
+
+    <!-- ACTUAL LETTER -->
+    <section class="letter-container" id="reassuranceLetter">
+
+        <div class="letter-paper">
+
+            <p class="tiny-heading">read this as many times as you need ♡</p>
+
+            <h2>Hey babe ❤️</h2>
+
+            <div class="letter-text">
+
+                <p>
+                    Hey babe
+                </p>
+
+                <p>
+                    So I am guessing u are reading this cause something in your... some stupid voice in your head keeps scaring u that'll I'll disappear one day from your life... baby... I choose u... I am not leaving u...it'll be stupid of me to do so.. cause there is litreally no one who can ever get me like u do... to insist that I wont leave u let me tell u why I love u... u are such a blessing... u are literally soo thoughtful likeee u remember when u like massaged my foot after reverbs in waf bites.. that was soo cute... u know to calm down during my break downs.. like it took u about 10nmims that day when I called u crying after my break up.. I slept... no one has calmed me down like that and most importantly u respect my frnds... and every girl... u don't treat them like crap... it's easy being with u cause there is no time for my body time for my frnds... We both are frnds with each other's frnds soo we don't need to alot time slots and all that stuff... I love that... and whatever made u think this way... whether it's me suddenly going silent ... We getting into a fight or just a random thought... i promise u if something bothers me I'll talk to u about it and ik you will too we'll sort it out.. we'll stay... We are gonna annoy each other a lot ... fight a lot... but I know we both love each other to THE coree... soo we'll fix it and we'll understand whatever happens and we'll work on it.. u are the most perfect and handsome man I have laid my eyes on... with your cute little pink lips... your fluffy black hair... your so damn hot shoulders.. your stare which makes me blush sooo hard and OMFG I can't even look at u without getting shy af when u look at me with those eyes... and don't get me started on that smile... the cutest thing one earth... my favourite wonder of the world.... it's soo pure and genuine and when u showcase your teeth with that little gap in the middle i wanna kiss u sooo badly... my mom has the samee gap and I love it... so baby... no I wont leave u and yes u can come back to this card anytime u feel like that or heyy u can just text me... I'll reassure u 1000 times if I have to..m and like when u ask me if I will leave u I am like... umm... excuse me?... I leave u?... that actually makes me feel u r actually srs about us when u need reassurance to see if I am too... cause id probably thing like this too... and ik you'll tell me I won't ever leave u baby amd yet I'll still ask and u can too.. and I'll tell u I'll never leave u ever... love u soo much squirrel
+                </p>
+
+            </div>
+
+            <div class="letter-ending">
+                ♡
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+<!-- CRICKET CORNER SCREEN -->
+<main class="room-screen" id="cricketScreen">
+
+    <button class="back-button" id="cricketBack">
+        ← back to the house
+    </button>
+
+    <div class="room-content cricket-content">
+
+        <p class="tiny-heading">welcome to the</p>
+
+        <h2>Cricket Corner 🏏</h2>
+
+        <p class="room-description">
+            For your best days, worst days, and everything in between.
+        </p>
+
+        <div class="card-grid">
+
+            <button class="memory-card bad-cricket-card" data-card="badcricket">
+                <div class="card-icon">🏏</div>
+                <h3>Open when you had a bad cricket day</h3>
+                <p>one bad match does not define you</p>
+            </button>
+
+            <button class="memory-card good-cricket-card" data-card="goodcricket">
+                <div class="card-icon">🏆</div>
+                <h3>Open when you had a good cricket day</h3>
+                <p>for when you absolutely smashed it</p>
+            </button>
+
+            <button class="memory-card fan-chant-card" id="fanChantCard">
+                <div class="card-icon">📣</div>
+                <h3>Think you're a bad cricket player?</h3>
+                <p>the crowd would like a word</p>
+            </button>
+
+        </div>
+
+    </div>
+
+</main>
+<!-- =========================
+     BAD CRICKET CARD
+========================= -->
+
+<main class="card-screen bad-cricket-screen" id="badCricketScreen">
+
+    <button class="back-button" id="badCricketBack">
+        ← back to cricket corner
+    </button>
+
+    <section class="lock-container" id="badCricketLock">
+
+        <div class="little-lock">🏏</div>
+
+        <p class="tiny-heading">this little letter is locked</p>
+
+        <h2>Open when you had a bad cricket day.</h2>
+
+        <p class="lock-hint">
+            Enter your four-digit code ♡
+        </p>
+
+        <div class="pin-display" id="badCricketPinDisplay">
+            <span>○</span>
+            <span>○</span>
+            <span>○</span>
+            <span>○</span>
+        </div>
+
+        <div class="number-pad">
+
+            <button data-number="1">1</button>
+            <button data-number="2">2</button>
+            <button data-number="3">3</button>
+
+            <button data-number="4">4</button>
+            <button data-number="5">5</button>
+            <button data-number="6">6</button>
+
+            <button data-number="7">7</button>
+            <button data-number="8">8</button>
+            <button data-number="9">9</button>
+
+            <button data-action="clear">⌫</button>
+            <button data-number="0">0</button>
+            <button data-action="submit">♡</button>
+
+        </div>
+
+        <p class="wrong-code" id="badCricketWrongCode">
+            Hmm... that's not it. Try again ♡
+        </p>
+
+    </section>
+
+    <section class="access-granted" id="badCricketAccess">
+
+        <div class="access-sparkles">
+            ✦ &nbsp; 🏏 &nbsp; ✦
+        </div>
+
+        <p>ACCESS GRANTED</p>
+
+        <span>your letter is opening...</span>
+
+    </section>
+
+    <section class="letter-container" id="badCricketLetter">
+
+        <div class="letter-paper">
+
+            <p class="tiny-heading">for the rough cricket days</p>
+
+            <h2>Hey babe 🏏</h2>
+
+            <div class="letter-text">
+
+                <p>
+                    Hey babe
+                </p>
+
+                <p>
+                    Rough day?..  lemme guesss.. your other girlfriend cricket wasn't very good to u tdy.. now I am not gonna tell u it's ok cause I know it's not.. it's annoy its bad and u feel terrible that u didn't do well despite having this whole thing of dedicating your life to her and pursuing her... and u will... u aren't gonna give up on her no matter what... one bad match doesn't make u a bad player... infact only days like this will teach u what u lack so u can improve... sit and think where u went wrong so that u won't make that mistake again.. by loosing tdy.
+ next time u step into that ground u step in as am evolved player... a better player.. I won't promise you'll win your next match but I will promise u that next match you'll be better if u take tdy as a learning.. only is such failures exist it'll make your success even more beautiful... imagining telling our kids... yea I loved cricket I pursued it and I won yayy.. I think they'll like it better and learn a lot more when u tell them who many times u had to go fall and how many times u picked yourself up to get to where u r... i want our kids to look up to a man who never gave up whether he wonbor lost is not the point.. he didn't stop fighting is the point... he loves cricket and cricket loves him... she won't give up on you neither should u... one day probably day u take out this very letter cause u lost a national match... maybe india pakistan who knows... i know whatever happens one day... u r gonna play for india maybe it's tdy.. if u did that I am proud of u baby even if u didn't I am really really proud of u for coming soo far... at whichever stage u are right now... just turn back and look at how far u have come... I am proud of u for that.. DONT U DARE THINK OF GIVING UPP... ILL BE UNPROUD. Yea hehe... so yea keep going Champ... love u soo much squirrel
+                </p>
+
+            </div>
+
+            <div class="letter-ending">
+                ♡
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+<!-- =========================
+     GOOD CRICKET CARD
+========================= -->
+
+<main class="card-screen good-cricket-screen" id="goodCricketScreen">
+
+    <!-- CONFETTI -->
+    <div class="good-cricket-confetti">
+        <span>✦</span>
+        <span>★</span>
+        <span>✧</span>
+        <span>♡</span>
+        <span>✦</span>
+        <span>★</span>
+        <span>✧</span>
+        <span>♡</span>
+    </div>
+
+    <!-- BACK BUTTON -->
+    <button class="back-button" id="goodCricketBack">
+        ← back to cricket corner
+    </button>
+
+    <!-- PASSWORD AREA -->
+    <section class="lock-container" id="goodCricketLock">
+
+        <div class="little-lock">🏆</div>
+
+        <p class="tiny-heading">this little letter is locked</p>
+
+        <h2>Open when you had a good cricket day.</h2>
+
+        <p class="lock-hint">
+            Enter your four-digit code ♡
+        </p>
+
+        <div class="pin-display" id="goodCricketPinDisplay">
+            <span>○</span>
+            <span>○</span>
+            <span>○</span>
+            <span>○</span>
+        </div>
+
+        <div class="number-pad">
+
+            <button data-number="1">1</button>
+            <button data-number="2">2</button>
+            <button data-number="3">3</button>
+
+            <button data-number="4">4</button>
+            <button data-number="5">5</button>
+            <button data-number="6">6</button>
+
+            <button data-number="7">7</button>
+            <button data-number="8">8</button>
+            <button data-number="9">9</button>
+
+            <button data-action="clear">⌫</button>
+            <button data-number="0">0</button>
+            <button data-action="submit">♡</button>
+
+        </div>
+
+        <p class="wrong-code" id="goodCricketWrongCode">
+            Hmm... that's not it. Try again ♡
+        </p>
+
+    </section>
+
+    <!-- ACCESS GRANTED -->
+    <section class="access-granted" id="goodCricketAccess">
+
+        <div class="access-sparkles">
+            ✦ &nbsp; 🏆 &nbsp; ✦
+        </div>
+
+        <p>ACCESS GRANTED</p>
+
+        <span>time to celebrate...</span>
+
+    </section>
+
+    <!-- ACTUAL LETTER -->
+    <section class="letter-container" id="goodCricketLetter">
+
+        <div class="letter-paper">
+
+            <p class="tiny-heading">for the days you absolutely smashed it</p>
+
+            <h2>Hey babe 🏆</h2>
+
+            <div class="letter-text">
+
+                <p>
+                    Hey babe
+                </p>
+
+                <p>
+                    YAYYY.. tdyyy is probably one of the best days of your LIFEEE.. and just know I AM THE PROUDEST EVER.. cause I know how hard u have worked for this... how much u pushed ... how many times u got up when u lost... I AM SOO FREAKING PROUD. GO ENJOY THIS..
+ take photos be load about it... screamm.. cause I am sure I am screaming and I am bragging about MY FREAKING AMAZING BOYFRIEND... I know you'll reach heights baby I always knew and I'll keep support u to go further and further...  TO THE WORLDS BEST CRICKET... from his biggest fan...LOVE U SOO MUCH SQUIRREL
+                </p>
+
+            </div>
+
+            <div class="letter-ending">
+                ♡
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+<!-- =========================
+     FAN CHANT SCREEN
+========================= -->
+
+<main class="card-screen fan-chant-screen" id="fanChantScreen">
+
+    <button class="back-button" id="fanChantBack">
+        ← back to cricket corner
+    </button>
+
+    <div class="fan-chant-content">
+
+        <p class="tiny-heading">a message from the stands</p>
+
+        <div class="fan-megaphone">📣</div>
+
+        <h2>Think you're a bad cricket player?</h2>
+
+        <p class="fan-chant-subtitle">
+            Yeah... the crowd disagrees.
+        </p>
+
+        <button class="play-chant-button" id="playChantButton">
+            ▶ PLAY THE CROWD
+        </button>
+
+        <p class="chant-status" id="chantStatus">
+            tap the button and listen ♡
+        </p>
+
+        <div class="stadium-crowd" id="stadiumCrowd">
+            <span>🙌</span>
+            <span>🏏</span>
+            <span>🙌</span>
+            <span>🏆</span>
+            <span>🙌</span>
+        </div>
+
+        <audio id="fanChantAudio" preload="auto">
+            <source src="fan-chant.mpeg" type="audio/mpeg">
+        </audio>
+
+    </div>
+
+</main>
+<!-- =========================
+     MEMORY WALL ROOM
+========================= -->
+
+<main class="room-screen" id="memoriesScreen">
+
+    <button class="back-button" id="memoriesBack">
+        ← back to the house
+    </button>
+
+    <div class="room-content memories-content">
+
+        <p class="tiny-heading">welcome to the</p>
+
+        <h2>Memory Wall 📸</h2>
+
+        <p class="room-description">
+            A little collection of us.
+        </p>
+
+        <div class="card-grid memory-room-grid">
+
+            <button class="memory-card remember-us-card" data-card="rememberus">
+                <div class="card-icon">📷</div>
+
+                <h3>Open when you wanna remember us</h3>
+
+                <p>some little pieces of us ♡</p>
+            </button>
+
+        </div>
+
+    </div>
+
+</main>
+<!-- =========================
+     REMEMBER US GALLERY
+========================= -->
+
+<main class="card-screen remember-us-screen" id="rememberUsScreen">
+
+    <button class="back-button" id="rememberUsBack">
+        ← back to memory wall
+    </button>
+
+
+    <!-- PASSWORD -->
+    <section class="lock-container" id="rememberUsLock">
+
+        <div class="little-lock">📸</div>
+
+        <p class="tiny-heading">
+            a little piece of us is locked away
+        </p>
+
+        <h2>Open when you wanna remember us.</h2>
+
+        <p class="lock-hint">
+            Enter your four-digit code ♡
+        </p>
+
+        <div class="pin-display" id="rememberUsPinDisplay">
+            <span>○</span>
+            <span>○</span>
+            <span>○</span>
+            <span>○</span>
+        </div>
+
+        <div class="number-pad">
+
+            <button data-number="1">1</button>
+            <button data-number="2">2</button>
+            <button data-number="3">3</button>
+
+            <button data-number="4">4</button>
+            <button data-number="5">5</button>
+            <button data-number="6">6</button>
+
+            <button data-number="7">7</button>
+            <button data-number="8">8</button>
+            <button data-number="9">9</button>
+
+            <button data-action="clear">⌫</button>
+            <button data-number="0">0</button>
+            <button data-action="submit">♡</button>
+
+        </div>
+
+        <p class="wrong-code" id="rememberUsWrongCode">
+            Hmm... that's not it. Try again ♡
+        </p>
+
+    </section>
+
+
+    <!-- ACCESS GRANTED -->
+    <section class="access-granted" id="rememberUsAccess">
+
+        <div class="access-sparkles">
+            ✦ &nbsp; 📸 &nbsp; ✦
+        </div>
+
+        <p>ACCESS GRANTED</p>
+
+        <span>opening our little memory box...</span>
+
+    </section>
+
+
+    <!-- PHOTO WALL -->
+    <section class="memory-gallery" id="rememberUsGallery">
+
+        <div class="memory-gallery-header">
+
+            <p class="tiny-heading">
+                little pieces of us
+            </p>
+
+            <h2>Remember Us ♡</h2>
+
+            <p>
+                tap any picture to look a little closer
+            </p>
+
+        </div>
+
+
+        <div class="polaroid-wall">
+
+            <button class="polaroid rotate-left">
+                <div class="tape"></div>
+                <img src="memory1.jpeg" alt="Our memory">
+                <span>♡</span>
+            </button>
+
+
+            <button class="polaroid rotate-right">
+                <div class="tape"></div>
+                <img src="memory2.jpeg" alt="Our memory">
+                <span>you + me</span>
+            </button>
+
+
+            <button class="polaroid rotate-small-left">
+                <div class="tape"></div>
+                <img src="memory3.jpeg" alt="Our memory">
+                <span>one of my favourites</span>
+            </button>
+
+
+            <button class="polaroid rotate-small-right">
+                <div class="tape"></div>
+                <img src="memory4.jpeg" alt="Our memory">
+                <span>us ♡</span>
+            </button>
+
+
+            <button class="polaroid rotate-left">
+                <div class="tape"></div>
+                <img src="memory5.jpeg" alt="Our memory">
+                <span>hehe</span>
+            </button>
+
+
+            <button class="polaroid rotate-right">
+                <div class="tape"></div>
+                <img src="memory6.jpeg" alt="Our memory">
+                <span>always my favourite</span>
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- PHOTO POPUP -->
+    <div class="photo-popup" id="photoPopup">
+
+        <button class="close-photo" id="closePhoto">
+            ×
+        </button>
+
+        <img id="popupImage" src="" alt="Memory">
+
+    </div>
+
+</main>
+<!-- =========================
+     COMFORT CORNER
+========================= -->
+
+<main class="room-screen" id="comfortScreen">
+
+    <button class="back-button" id="comfortBack">
+        ← back to the house
+    </button>
+
+    <div class="room-content comfort-content">
+
+        <p class="tiny-heading">welcome to the</p>
+
+        <h2>Comfort Corner 🧸</h2>
+
+        <p class="room-description">
+            For when you need a little extra me.
+        </p>
+
+        <div class="card-grid">
+
+            <button class="memory-card emergency-card" id="emergencyCard">
+                <div class="card-icon">🆘</div>
+                <h3>Emergency Me</h3>
+                <p>for when you need me right now</p>
+            </button>
+
+            <button class="memory-card love-list-card" id="loveListCard">
+                <div class="card-icon">💗</div>
+                <h3>10 Things I Love About You</h3>
+                <p>only ten... somehow</p>
+            </button>
+
+        </div>
+
+    </div>
+
+</main>
+<!-- =========================
+     10 THINGS I LOVE ABOUT YOU
+========================= -->
+
+<main class="card-screen love-list-screen" id="loveListScreen">
+
+    <button class="back-button" id="loveListBack">
+        ← back to comfort corner
+    </button>
+
+    <div class="love-list-content">
+
+        <p class="tiny-heading">just a few reasons</p>
+
+        <h2>10 Things I Love About You ♡</h2>
+
+        <div class="love-card" id="loveCard">
+
+            <div class="love-number" id="loveNumber">
+                1 / 10
+            </div>
+
+            <div class="love-icon">
+                ♡
+            </div>
+
+            <p id="loveText">
+                your amazing smile which is the most genuine thing I have ever seen
+            </p>
+
+            <button class="next-love-button" id="nextLoveButton">
+                next ♡
+            </button>
+
+        </div>
+
+        <p class="love-ending" id="loveEnding">
+            And somehow this is still only ten. ♡
+        </p>
+
+    </div>
+
+</main>
+<!-- =========================
+     EMERGENCY ME
+========================= -->
+
+<main class="card-screen emergency-me-screen" id="emergencyMeScreen">
+
+    <button class="back-button" id="emergencyMeBack">
+        ← back to comfort corner
+    </button>
+
+    <div class="emergency-me-content">
+
+        <div class="emergency-teddy">🧸</div>
+
+        <p class="tiny-heading">emergency me</p>
+
+        <h2>Okay. I'm here. ♡</h2>
+
+        <p class="emergency-intro">
+            You don't have to figure anything out right now.<br>
+            Pick what you need from me.
+        </p>
+
+
+        <div class="emergency-options">
+
+            <button class="emergency-option"
+                    data-emergency="reassurance">
+                ♡ I need reassurance
+            </button>
+
+            <button class="emergency-option"
+                    data-emergency="brain">
+                ☁️ My brain won't shut up
+            </button>
+
+            <button class="emergency-option"
+                    data-emergency="enough">
+                ✦ I feel like I'm not good enough
+            </button>
+
+            <button class="emergency-option"
+                    data-emergency="need">
+                🧸 I need you rn :(
+            </button>
+
+            <button class="emergency-option"
+                    data-emergency="distract">
+                🎀 Distract me
+            </button>
+
+            <button class="emergency-option"
+                    data-emergency="love">
+                💗 Tell me you love me
+            </button>
+
+            <button class="emergency-option"
+                    data-emergency="hug">
+                🫂 Virtual hug please
+            </button>
+
+            <button class="emergency-option"
+                    data-emergency="smile">
+                ☀️ Make me smile
+            </button>
+
+        </div>
+
+
+        <button class="just-need-you-button"
+                data-emergency="justyou">
+
+            None of these. I just need you.
+
+        </button>
+
+
+        <!-- MESSAGE BOX -->
+
+        <div class="emergency-message-box"
+             id="emergencyMessageBox">
+
+            <button class="emergency-close"
+                    id="emergencyClose">
+                ×
+            </button>
+
+            <div class="emergency-message-icon"
+                 id="emergencyMessageIcon">
+                ♡
+            </div>
+
+            <h3 id="emergencyMessageTitle">
+                I'm here.
+            </h3>
+
+            <p id="emergencyMessageText"></p>
+
+            <button class="emergency-extra-button"
+                    id="emergencyExtraButton">
+            </button>
+
+        </div>
+
+    </div>
+
+</main>
+<!-- =========================
+     SECRET DRAWER
+========================= -->
+
+<main class="card-screen secret-screen" id="secretScreen">
+
+    <button class="back-button" id="secretBack">
+        ← back to the house
+    </button>
+
+    <div class="secret-content">
+
+        <div class="secret-lock-icon">🔐</div>
+
+        <p class="tiny-heading">you found something</p>
+
+        <h2>There's something here for you.</h2>
+
+        <p class="secret-clue-label">
+            your clue:
+        </p>
+
+        <div class="secret-clue">
+            “Think of the day our story became ours.”
+        </div>
+
+        <p class="secret-small-text">
+            four digits. you know this one ♡
+        </p>
+
+
+        <div class="pin-display" id="secretPinDisplay">
+            <span>○</span>
+            <span>○</span>
+            <span>○</span>
+            <span>○</span>
+        </div>
+
+
+        <div class="number-pad secret-number-pad">
+
+            <button data-number="1">1</button>
+            <button data-number="2">2</button>
+            <button data-number="3">3</button>
+
+            <button data-number="4">4</button>
+            <button data-number="5">5</button>
+            <button data-number="6">6</button>
+
+            <button data-number="7">7</button>
+            <button data-number="8">8</button>
+            <button data-number="9">9</button>
+
+            <button data-action="clear">⌫</button>
+            <button data-number="0">0</button>
+            <button data-action="submit">♡</button>
+
+        </div>
+
+        <p class="wrong-code" id="secretWrongCode">
+            Nopeee... think about the clue again ♡
+        </p>
+
+    </div>
+
+
+    <!-- YOU FOUND IT -->
+    <section class="secret-found" id="secretFound">
+
+        <div class="secret-found-sparkles">
+            ✦ ♡ ✧ ♡ ✦
+        </div>
+
+        <p class="tiny-heading">access granted</p>
+
+        <h2>YOU FOUND IT.</h2>
+
+        <p>
+            Okay... this one is a little different.
+        </p>
+
+        <button class="open-secret-button" id="openSecretButton">
+            open the secret ♡
+        </button>
+
+    </section>
+
+
+    <!-- SECRET VIDEO -->
+    <section class="secret-video-section" id="secretVideoSection">
+
+        <p class="tiny-heading">behind the scenes</p>
+
+        <h2>So... you actually found it.</h2>
+
+        <p class="secret-video-intro">
+            You have absolutely no idea how long it took me to make this 😭
+        </p>
+
+        <div class="secret-video-frame">
+
+    <video
+        class="secret-video"
+        id="secretVideo"
+        controls
+        playsinline
+        preload="metadata"
+    >
+        <source src="secret-video.mp4" type="video/mp4">
+
+        Your browser does not support video playback.
+    </video>
+
+</div>
+
+        <p class="secret-ending">
+            and yes... I documented the whole chaos ♡
+        </p>
+
+    </section>
+
+</main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
